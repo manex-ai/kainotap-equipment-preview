@@ -1,2 +1,2 @@
-# kainotap-equipment-preview
-Independent MANEX website concept for Kainotap equipment supplier
+# Kainotap independent concept
+No verified official logo or price list. Proposed mark and labeled enquiry examples.
